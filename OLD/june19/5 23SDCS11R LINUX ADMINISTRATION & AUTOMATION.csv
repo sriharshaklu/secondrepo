@@ -1,0 +1,17 @@
+student_uni_id,sprofileid,pcmciiid,coursecode,l_actual_conducted,t_actual_conducted,p_actual_conducted,s_actual_conducted,l_attended,t_attended,p_attended,s_attended,l_absent,t_absent,p_absent,s_absent,l_extra,t_extra,p_extra,s_extra,l_ambigous,t_ambigous,p_ambigous,s_ambigous,lc_considered,tc_considered,pc_considered,sc_considered,le_upper_considered,te_upper_considered,pe_upper_considered,se_upper_considered,l_after_e_considered,t_after_e_considered,p_after_e_considered,s_after_e_considered,attendance_percentage,approvallevel1,approvallevel2,approvallevel3,PromoteStatus
+2300030703,63910,68594,23SDCS11R,0,0,2,8,0,0,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,8,100,NR,NR,NR,P
+2300030737,63950,68594,23SDCS11R,0,0,2,8,0,0,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,8,100,NR,NR,NR,P
+2300033244,65347,68594,23SDCS11R,0,0,2,8,0,0,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,8,100,NR,NR,NR,P
+2300031161,63717,68594,23SDCS11R,0,0,2,8,0,0,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,8,100,NR,NR,NR,P
+2300031811,62766,68594,23SDCS11R,0,0,2,8,0,0,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,8,100,NR,NR,NR,P
+2300039002,83190,68594,23SDCS11R,0,0,2,8,0,0,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,8,100,NR,NR,NR,P
+2300030276,63685,68594,23SDCS11R,0,0,2,8,0,0,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,8,100,NR,NR,NR,P
+2300030081,64255,68594,23SDCS11R,0,0,2,8,0,0,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,8,100,NR,NR,NR,P
+2300032819,64397,68594,23SDCS11R,0,0,2,8,0,0,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,8,100,NR,NR,NR,P
+2300039169,91264,68594,23SDCS11R,0,0,2,8,0,0,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,8,100,NR,NR,NR,P
+2300033003,62725,68594,23SDCS11R,0,0,2,8,0,0,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,8,100,NR,NR,NR,P
+2300033331,64495,68594,23SDCS11R,0,0,2,8,0,0,2,6,0,0,0,2,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,6,84,Pending,Pending,NR,D
+2300031833,64913,68594,23SDCS11R,0,0,2,8,0,0,2,6,0,0,0,2,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,6,84,Pending,Pending,NR,D
+2300032478,68969,68594,23SDCS11R,0,0,2,8,0,0,2,4,0,0,0,4,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,4,67,Pending,Pending,Pending,D
+2300030235,69638,68594,23SDCS11R,0,0,2,8,0,0,0,8,0,0,2,0,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,0,8,67,Pending,Pending,Pending,D
+2300033743,63412,68594,23SDCS11R,0,0,2,8,0,0,2,4,0,0,0,4,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,4,67,Pending,Pending,Pending,D

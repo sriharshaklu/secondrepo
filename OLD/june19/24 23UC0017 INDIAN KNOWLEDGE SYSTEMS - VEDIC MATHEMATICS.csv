@@ -1,0 +1,11 @@
+student_uni_id,sprofileid,pcmciiid,coursecode,l_actual_conducted,t_actual_conducted,p_actual_conducted,s_actual_conducted,l_attended,t_attended,p_attended,s_attended,l_absent,t_absent,p_absent,s_absent,l_extra,t_extra,p_extra,s_extra,l_ambigous,t_ambigous,p_ambigous,s_ambigous,lc_considered,tc_considered,pc_considered,sc_considered,le_upper_considered,te_upper_considered,pe_upper_considered,se_upper_considered,l_after_e_considered,t_after_e_considered,p_after_e_considered,s_after_e_considered,attendance_percentage,approvallevel1,approvallevel2,approvallevel3,PromoteStatus
+2300032836,62746,68575,23UC0017,0,0,0,4,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,1,0,0,0,4,100,NR,NR,NR,P
+2300031311,65054,68575,23UC0017,0,0,0,4,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,1,0,0,0,4,100,NR,NR,NR,P
+2300032181,65039,68575,23UC0017,0,0,0,4,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,1,0,0,0,4,100,NR,NR,NR,P
+2300030690,63145,68575,23UC0017,0,0,0,4,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,1,0,0,0,4,100,NR,NR,NR,P
+2300039001,82527,68575,23UC0017,0,0,0,4,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,1,0,0,0,4,100,NR,NR,NR,P
+2300039004,83029,68575,23UC0017,0,0,0,4,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,1,0,0,0,4,100,NR,NR,NR,P
+2300039164,88894,68575,23UC0017,0,0,0,4,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,1,0,0,0,4,100,NR,NR,NR,P
+2300039162,86787,68575,23UC0017,0,0,0,4,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,1,0,0,0,4,100,NR,NR,NR,P
+2300033923,77024,68575,23UC0017,0,0,0,4,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,1,0,0,0,4,100,NR,NR,NR,P
+2300039163,88665,68575,23UC0017,0,0,0,4,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,1,0,0,0,4,100,NR,NR,NR,P

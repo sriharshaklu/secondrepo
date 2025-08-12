@@ -1,0 +1,15 @@
+student_uni_id,sprofileid,pcmciiid,coursecode,l_actual_conducted,t_actual_conducted,p_actual_conducted,s_actual_conducted,l_attended,t_attended,p_attended,s_attended,l_absent,t_absent,p_absent,s_absent,l_extra,t_extra,p_extra,s_extra,l_ambigous,t_ambigous,p_ambigous,s_ambigous,lc_considered,tc_considered,pc_considered,sc_considered,le_upper_considered,te_upper_considered,pe_upper_considered,se_upper_considered,l_after_e_considered,t_after_e_considered,p_after_e_considered,s_after_e_considered,attendance_percentage,approvallevel1,approvallevel2,approvallevel3,PromoteStatus
+2300031565,62642,68606,23MT2014,4,4,0,0,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,4,0,0,1,1,0,0,4,4,0,0,100,NR,NR,NR,P
+2300031247,69694,68606,23MT2014,4,4,0,0,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,4,0,0,1,1,0,0,4,4,0,0,100,NR,NR,NR,P
+2300039002,83190,68606,23MT2014,4,4,0,0,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,4,0,0,1,1,0,0,4,4,0,0,100,NR,NR,NR,P
+2300039162,86787,68606,23MT2014,4,4,0,0,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,4,0,0,1,1,0,0,4,4,0,0,100,NR,NR,NR,P
+2300039119,84324,68606,23MT2014,4,4,0,0,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,4,0,0,1,1,0,0,4,4,0,0,100,NR,NR,NR,P
+2300030372,63192,68606,23MT2014,4,4,0,0,2,4,0,0,2,0,0,0,0,0,0,0,0,0,0,0,4,4,0,0,1,1,0,0,2,4,0,0,75,Pending,Pending,NR,D
+2300033845,67272,68606,23MT2014,4,4,0,0,2,4,0,0,2,0,0,0,0,0,0,0,0,0,0,0,4,4,0,0,1,1,0,0,2,4,0,0,75,Pending,Pending,NR,D
+2300033331,64495,68606,23MT2014,4,4,0,0,2,4,0,0,2,0,0,0,0,0,0,0,0,0,0,0,4,4,0,0,1,1,0,0,2,4,0,0,75,Pending,Pending,NR,D
+2300033082,65614,68606,23MT2014,4,4,0,0,2,4,0,0,2,0,0,0,0,0,0,0,0,0,0,0,4,4,0,0,1,1,0,0,2,4,0,0,75,Pending,Pending,NR,D
+2300031395,63960,68606,23MT2014,4,4,0,0,2,4,0,0,2,0,0,0,0,0,0,0,0,0,0,0,4,4,0,0,1,1,0,0,2,4,0,0,75,Pending,Pending,NR,D
+2300031789,64207,68606,23MT2014,4,4,0,0,2,4,0,0,2,0,0,0,0,0,0,0,0,0,0,0,4,4,0,0,1,1,0,0,2,4,0,0,75,Pending,Pending,NR,D
+2300031077,69491,68606,23MT2014,4,4,0,0,2,4,0,0,2,0,0,0,0,0,0,0,0,0,0,0,4,4,0,0,1,1,0,0,2,4,0,0,75,Pending,Pending,NR,D
+2300031016,65388,68606,23MT2014,4,4,0,0,2,2,0,0,2,2,0,0,0,0,0,0,0,0,0,0,4,4,0,0,1,1,0,0,2,2,0,0,50,Pending,Pending,Pending,D
+2300032478,68969,68606,23MT2014,4,4,0,0,0,0,0,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,1,1,0,0,0,0,0,0,0,Pending,Pending,Pending,D

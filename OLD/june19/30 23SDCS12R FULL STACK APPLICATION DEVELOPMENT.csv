@@ -1,0 +1,7 @@
+student_uni_id,sprofileid,pcmciiid,coursecode,l_actual_conducted,t_actual_conducted,p_actual_conducted,s_actual_conducted,l_attended,t_attended,p_attended,s_attended,l_absent,t_absent,p_absent,s_absent,l_extra,t_extra,p_extra,s_extra,l_ambigous,t_ambigous,p_ambigous,s_ambigous,lc_considered,tc_considered,pc_considered,sc_considered,le_upper_considered,te_upper_considered,pe_upper_considered,se_upper_considered,l_after_e_considered,t_after_e_considered,p_after_e_considered,s_after_e_considered,attendance_percentage,approvallevel1,approvallevel2,approvallevel3,PromoteStatus
+2300033714,69433,68649,23SDCS12R,0,0,2,8,0,0,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,8,100,NR,NR,NR,P
+2300039119,84324,68649,23SDCS12R,0,0,2,8,0,0,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,8,100,NR,NR,NR,P
+2300032583,69716,68649,23SDCS12R,0,0,2,8,0,0,2,6,0,0,0,2,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,6,84,Pending,Pending,NR,D
+2300031419,62855,68649,23SDCS12R,0,0,2,8,0,0,2,6,0,0,0,2,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,6,84,Pending,Pending,NR,D
+2300031954,65253,68649,23SDCS12R,0,0,2,8,0,0,2,6,0,0,0,2,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,6,84,Pending,Pending,NR,D
+2300033134,63366,68649,23SDCS12R,0,0,2,8,0,0,2,6,0,0,0,2,0,0,0,0,0,0,0,0,0,0,2,8,0,0,1,1,0,0,2,6,84,Pending,Pending,NR,D

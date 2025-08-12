@@ -1,0 +1,8 @@
+student_uni_id,sprofileid,pcmciiid,coursecode,l_actual_conducted,t_actual_conducted,p_actual_conducted,s_actual_conducted,l_attended,t_attended,p_attended,s_attended,l_absent,t_absent,p_absent,s_absent,l_extra,t_extra,p_extra,s_extra,l_ambigous,t_ambigous,p_ambigous,s_ambigous,lc_considered,tc_considered,pc_considered,sc_considered,le_upper_considered,te_upper_considered,pe_upper_considered,se_upper_considered,l_after_e_considered,t_after_e_considered,p_after_e_considered,s_after_e_considered,attendance_percentage,approvallevel1,approvallevel2,approvallevel3,PromoteStatus
+2300033184,67530,68604,23MT2004,4,6,0,0,4,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,6,0,0,1,1,0,0,4,6,0,0,100,NR,NR,NR,P
+2300033714,69433,68604,23MT2004,4,6,0,0,4,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,6,0,0,1,1,0,0,4,6,0,0,100,NR,NR,NR,P
+2300031200,64707,68604,23MT2004,4,6,0,0,4,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,6,0,0,1,1,0,0,4,6,0,0,100,NR,NR,NR,P
+2300030136,65057,68604,23MT2004,4,6,0,0,2,6,0,0,2,0,0,0,0,0,0,0,0,0,0,0,4,6,0,0,1,1,0,0,2,6,0,0,80,Pending,Pending,NR,D
+2300033518,69441,68604,23MT2004,4,6,0,0,4,4,0,0,0,2,0,0,0,0,0,0,0,0,0,0,4,6,0,0,1,1,0,0,4,4,0,0,80,Pending,Pending,NR,D
+2300032583,69716,68604,23MT2004,4,6,0,0,2,4,0,0,2,2,0,0,0,0,0,0,0,0,0,0,4,6,0,0,1,1,0,0,2,4,0,0,60,Pending,Pending,Pending,D
+2300030725,64461,68604,23MT2004,4,6,0,0,2,2,0,0,2,4,0,0,0,0,0,0,0,0,0,0,4,6,0,0,1,1,0,0,2,2,0,0,40,Pending,Pending,Pending,D

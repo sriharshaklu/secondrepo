@@ -1,0 +1,9 @@
+student_uni_id,sprofileid,pcmciiid,coursecode,l_actual_conducted,t_actual_conducted,p_actual_conducted,s_actual_conducted,l_attended,t_attended,p_attended,s_attended,l_absent,t_absent,p_absent,s_absent,l_extra,t_extra,p_extra,s_extra,l_ambigous,t_ambigous,p_ambigous,s_ambigous,lc_considered,tc_considered,pc_considered,sc_considered,le_upper_considered,te_upper_considered,pe_upper_considered,se_upper_considered,l_after_e_considered,t_after_e_considered,p_after_e_considered,s_after_e_considered,attendance_percentage,approvallevel1,approvallevel2,approvallevel3,PromoteStatus
+2300033845,67272,68588,23EC2210R,10,0,6,0,10,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,6,0,1,0,1,0,10,0,6,0,100,NR,NR,NR,P
+2300031288,62727,68588,23EC2210R,10,0,6,0,10,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,6,0,1,0,1,0,10,0,6,0,100,NR,NR,NR,P
+2300031265,63893,68588,23EC2210R,10,0,6,0,10,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,6,0,1,0,1,0,10,0,6,0,100,NR,NR,NR,P
+2300033518,69441,68588,23EC2210R,10,0,6,0,10,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,6,0,1,0,1,0,10,0,6,0,100,NR,NR,NR,P
+2300033761,66886,68588,23EC2210R,10,0,6,0,10,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,6,0,1,0,1,0,10,0,6,0,100,NR,NR,NR,P
+2300030432,65215,68588,23EC2210R,10,0,6,0,9,0,5,0,1,0,1,0,0,0,0,0,0,0,0,0,10,0,6,0,1,0,1,0,9,0,5,0,89,NR,NR,NR,P
+2300033703,67871,68588,23EC2210R,10,0,6,0,8,0,6,0,2,0,0,0,0,0,0,0,0,0,0,0,10,0,6,0,1,0,1,0,8,0,6,0,85,NR,NR,NR,P
+2300039168,91263,68588,23EC2210R,10,0,6,0,8,0,6,0,2,0,0,0,0,0,0,0,0,0,0,0,10,0,6,0,1,0,1,0,8,0,6,0,85,NR,NR,NR,P

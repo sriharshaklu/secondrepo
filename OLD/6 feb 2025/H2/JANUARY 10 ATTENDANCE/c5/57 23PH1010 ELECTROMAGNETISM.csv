@@ -1,0 +1,14 @@
+student_uni_id,sprofileid,pcmciiid,coursecode,l_actual_conducted,t_actual_conducted,p_actual_conducted,s_actual_conducted,l_attended,t_attended,p_attended,s_attended,l_absent,t_absent,p_absent,s_absent,l_extra,t_extra,p_extra,s_extra,l_ambigous,t_ambigous,p_ambigous,s_ambigous,lc_considered,tc_considered,pc_considered,sc_considered,le_upper_considered,te_upper_considered,pe_upper_considered,se_upper_considered,l_after_e_considered,t_after_e_considered,p_after_e_considered,s_after_e_considered,attendance_percentage,approvallevel1,approvallevel2,approvallevel3,PromoteStatus
+2300090320,69489,64489,23PH1010,9,0,4,0,8,0,4,0,1,0,0,0,0,0,0,0,0,0,0,0,9,0,4,0,1,0,1,0,8,0,4,0,91,NR,NR,NR,P
+2300090321,69518,64489,23PH1010,9,0,4,0,8,0,4,0,1,0,0,0,0,0,0,0,0,0,0,0,9,0,4,0,1,0,1,0,8,0,4,0,91,NR,NR,NR,P
+2300090379,68194,64489,23PH1010,10,0,6,0,8,0,6,0,2,0,0,0,0,0,0,0,0,0,0,0,10,0,6,0,1,0,1,0,8,0,6,0,85,NR,NR,NR,P
+2300090271,68711,64489,23PH1010,9,0,4,0,5,0,4,0,4,0,0,0,0,0,0,0,0,0,0,0,9,0,4,0,1,0,1,0,5,0,4,0,64,Pending,Pending,Pending,D
+2300090252,67596,64489,23PH1010,9,0,4,0,6,0,2,0,3,0,2,0,0,0,0,0,0,0,0,0,9,0,4,0,1,0,1,0,6,0,2,0,64,Pending,Pending,Pending,D
+2300090315,69591,64489,23PH1010,9,0,4,0,4,0,2,0,5,0,2,0,0,0,0,0,0,0,0,0,9,0,4,0,1,0,1,0,4,0,2,0,46,Pending,Pending,Pending,D
+2300090134,68974,64489,23PH1010,9,0,4,0,4,0,0,0,5,0,4,0,0,0,0,0,0,0,0,0,9,0,4,0,1,0,1,0,4,0,0,0,37,Pending,Pending,Pending,D
+2300090053,67708,64489,23PH1010,6,0,0,0,2,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,6,0,0,0,1,0,0,0,2,0,0,0,34,Pending,Pending,Pending,D
+2300090010,67424,64489,23PH1010,10,0,6,0,3,0,2,0,0,0,0,0,0,0,0,0,7,0,4,0,10,0,6,0,1,0,1,0,3,0,2,0,31,Pending,Pending,Pending,D
+2300090137,67431,64489,23PH1010,10,0,6,0,3,0,2,0,0,0,0,0,0,0,0,0,7,0,4,0,10,0,6,0,1,0,1,0,3,0,2,0,31,Pending,Pending,Pending,D
+2300090185,65675,64489,23PH1010,10,0,6,0,3,0,0,0,0,0,2,0,0,0,0,0,7,0,4,0,10,0,6,0,1,0,1,0,3,0,0,0,24,Pending,Pending,Pending,D
+2300090383,70534,64489,23PH1010,10,0,6,0,3,0,0,0,0,0,2,0,0,0,0,0,7,0,4,0,10,0,6,0,1,0,1,0,3,0,0,0,24,Pending,Pending,Pending,D
+2300030928,63720,64489,23PH1010,10,0,6,0,2,0,0,0,1,0,2,0,0,0,0,0,7,0,4,0,10,0,6,0,1,0,1,0,2,0,0,0,16,Pending,Pending,Pending,D

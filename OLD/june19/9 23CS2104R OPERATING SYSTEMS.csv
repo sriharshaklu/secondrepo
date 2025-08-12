@@ -1,0 +1,16 @@
+student_uni_id,sprofileid,pcmciiid,coursecode,l_actual_conducted,t_actual_conducted,p_actual_conducted,s_actual_conducted,l_attended,t_attended,p_attended,s_attended,l_absent,t_absent,p_absent,s_absent,l_extra,t_extra,p_extra,s_extra,l_ambigous,t_ambigous,p_ambigous,s_ambigous,lc_considered,tc_considered,pc_considered,sc_considered,le_upper_considered,te_upper_considered,pe_upper_considered,se_upper_considered,l_after_e_considered,t_after_e_considered,p_after_e_considered,s_after_e_considered,attendance_percentage,approvallevel1,approvallevel2,approvallevel3,PromoteStatus
+2300031847,64062,68607,23CS2104R,7,0,5,0,7,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,5,0,1,0,1,0,7,0,5,0,100,NR,NR,NR,P
+2300033395,69886,68607,23CS2104R,7,0,5,0,7,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,5,0,1,0,1,0,7,0,5,0,100,NR,NR,NR,P
+2300033184,67530,68607,23CS2104R,7,0,5,0,7,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,5,0,1,0,1,0,7,0,5,0,100,NR,NR,NR,P
+2300031459,66845,68607,23CS2104R,7,0,5,0,7,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,5,0,1,0,1,0,7,0,5,0,100,NR,NR,NR,P
+2300039163,88665,68607,23CS2104R,7,0,5,0,7,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,5,0,1,0,1,0,7,0,5,0,100,NR,NR,NR,P
+2300031200,64707,68607,23CS2104R,7,0,5,0,7,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,5,0,1,0,1,0,7,0,5,0,100,NR,NR,NR,P
+2300032730,62833,68607,23CS2104R,7,0,5,0,7,0,3,0,0,0,2,0,0,0,0,0,0,0,0,0,7,0,5,0,1,0,1,0,7,0,3,0,90,NR,NR,NR,P
+2300031565,62642,68607,23CS2104R,7,0,5,0,6,0,4,0,1,0,1,0,0,0,0,0,0,0,0,0,7,0,5,0,1,0,1,0,6,0,4,0,85,NR,NR,NR,P
+2300033552,62799,68607,23CS2104R,7,0,5,0,6,0,4,0,1,0,1,0,0,0,0,0,0,0,0,0,7,0,5,0,1,0,1,0,6,0,4,0,85,NR,NR,NR,P
+2300031363,63835,68607,23CS2104R,7,0,5,0,6,0,4,0,1,0,1,0,0,0,0,0,0,0,0,0,7,0,5,0,1,0,1,0,6,0,4,0,85,NR,NR,NR,P
+2300039006,82550,68607,23CS2104R,7,0,5,0,5,0,5,0,2,0,0,0,0,0,0,0,0,0,0,0,7,0,5,0,1,0,1,0,5,0,5,0,79,Pending,Pending,NR,D
+2300033056,64421,68607,23CS2104R,7,0,5,0,6,0,2,0,1,0,3,0,0,0,0,0,0,0,0,0,7,0,5,0,1,0,1,0,6,0,2,0,74,Pending,Pending,Pending,D
+2300039089,84140,68607,23CS2104R,7,0,5,0,5,0,3,0,1,0,1,0,0,0,0,0,1,0,1,0,7,0,5,0,1,0,1,0,5,0,3,0,69,Pending,Pending,Pending,D
+2300030372,63192,68607,23CS2104R,7,0,5,0,4,0,4,0,3,0,1,0,0,0,0,0,0,0,0,0,7,0,5,0,1,0,1,0,4,0,4,0,64,Pending,Pending,Pending,D
+2300031395,63960,68607,23CS2104R,7,0,5,0,2,0,4,0,5,0,1,0,0,0,0,0,0,0,0,0,7,0,5,0,1,0,1,0,2,0,4,0,43,Pending,Pending,Pending,D

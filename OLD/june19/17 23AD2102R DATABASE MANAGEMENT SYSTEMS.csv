@@ -1,0 +1,8 @@
+student_uni_id,sprofileid,pcmciiid,coursecode,l_actual_conducted,t_actual_conducted,p_actual_conducted,s_actual_conducted,l_attended,t_attended,p_attended,s_attended,l_absent,t_absent,p_absent,s_absent,l_extra,t_extra,p_extra,s_extra,l_ambigous,t_ambigous,p_ambigous,s_ambigous,lc_considered,tc_considered,pc_considered,sc_considered,le_upper_considered,te_upper_considered,pe_upper_considered,se_upper_considered,l_after_e_considered,t_after_e_considered,p_after_e_considered,s_after_e_considered,attendance_percentage,approvallevel1,approvallevel2,approvallevel3,PromoteStatus
+2300031588,64375,68609,23AD2102R,10,0,4,0,10,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,4,0,1,0,1,0,10,0,4,0,100,NR,NR,NR,P
+2300030136,65057,68609,23AD2102R,10,0,4,0,10,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,4,0,1,0,1,0,10,0,4,0,100,NR,NR,NR,P
+2300033487,69420,68609,23AD2102R,10,0,4,0,10,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,4,0,1,0,1,0,10,0,4,0,100,NR,NR,NR,P
+2300033837,64984,68609,23AD2102R,10,0,4,0,10,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,4,0,1,0,1,0,10,0,4,0,100,NR,NR,NR,P
+2300033014,65284,68609,23AD2102R,10,0,4,0,7,0,2,0,3,0,2,0,0,0,0,0,0,0,0,0,10,0,4,0,1,0,1,0,7,0,2,0,67,Pending,Pending,Pending,D
+2300031957,64502,68609,23AD2102R,10,0,4,0,7,0,2,0,3,0,2,0,0,0,0,0,0,0,0,0,10,0,4,0,1,0,1,0,7,0,2,0,67,Pending,Pending,Pending,D
+2300032165,65622,68609,23AD2102R,10,0,4,0,5,0,4,0,5,0,0,0,0,0,0,0,0,0,0,0,10,0,4,0,1,0,1,0,5,0,4,0,59,Pending,Pending,Pending,D

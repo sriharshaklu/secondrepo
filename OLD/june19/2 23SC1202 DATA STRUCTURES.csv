@@ -1,0 +1,5 @@
+student_uni_id,sprofileid,pcmciiid,coursecode,l_actual_conducted,t_actual_conducted,p_actual_conducted,s_actual_conducted,l_attended,t_attended,p_attended,s_attended,l_absent,t_absent,p_absent,s_absent,l_extra,t_extra,p_extra,s_extra,l_ambigous,t_ambigous,p_ambigous,s_ambigous,lc_considered,tc_considered,pc_considered,sc_considered,le_upper_considered,te_upper_considered,pe_upper_considered,se_upper_considered,l_after_e_considered,t_after_e_considered,p_after_e_considered,s_after_e_considered,attendance_percentage,approvallevel1,approvallevel2,approvallevel3,PromoteStatus
+2300031573,63754,68584,23SC1202,8,0,8,4,8,0,8,4,0,0,0,0,0,0,0,0,0,0,0,0,8,0,8,4,1,0,1,1,8,0,8,4,100,NR,NR,NR,P
+2300032579,65881,68584,23SC1202,8,0,8,4,4,0,8,4,4,0,0,0,0,0,0,0,0,0,0,0,8,0,8,4,1,0,1,1,4,0,8,4,70,Pending,Pending,Pending,D
+2300033204,67331,68584,23SC1202,8,0,8,4,4,0,8,4,4,0,0,0,0,0,0,0,0,0,0,0,8,0,8,4,1,0,1,1,4,0,8,4,70,Pending,Pending,Pending,D
+2300030108,62754,68584,23SC1202,8,0,8,4,4,0,0,0,4,0,8,4,0,0,0,0,0,0,0,0,8,0,8,4,1,0,1,1,4,0,0,0,31,Pending,Pending,Pending,D
